@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Climate Sentiment Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="main-bg">
+
+<div class="card">
+    <h2>🌍 Climate Change Sentiment Analysis</h2>
+
+    <form action="/predict" method="post">
+        <textarea name="text" rows="5" placeholder="Enter climate-related text..." required></textarea>
+        <br><br>
+        <button type="submit">Analyze Sentiment</button>
+    </form>
+</div>
+
+</body>
+</html>

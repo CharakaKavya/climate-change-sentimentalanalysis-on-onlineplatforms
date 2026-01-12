@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sentiment Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="result-bg">
+
+<div class="card">
+    <h2>📊 Sentiment Result</h2>
+
+    <p><b>Input Text:</b><br>{{ text }}</p>
+
+    <h3 class="{{ sentiment|lower }}">
+        {{ emoji }} {{ sentiment }}
+    </h3>
+
+    <!-- <p>Confidence: {{ score }}</p> -->
+
+    <a href="/" class="btn">Analyze Another Text</a>
+    <a href="/cai" class="btn secondary">View CAI Report</a>
+</div>
+
+</body>
+</html>
